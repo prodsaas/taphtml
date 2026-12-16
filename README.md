@@ -2,7 +2,7 @@
 
 TapHTML is an open-source, self-hostable live chat platform. It allows you to run your own live chat widget, store your own data, and avoid third-party tracking cookies.
 
-The project is structured as a monorepo containing the backend API, dashboard, browser extensions, and embeddable widget.
+The project is structured as a monorepo containing the backend API, dashboard, browser extensions, embeddable widget, and npm package.
 
 ## Repository Structure
 
@@ -10,6 +10,7 @@ The project is structured as a monorepo containing the backend API, dashboard, b
 * **`dashboard`**: Preact dashboard interface.
 * **`widget`**: Preact live chat client interface.
 * **`extension`**: Preact browser extension for Chrome and Firefox.
+* **`npmjs`**: Source for the [`@prodsaas/taphtml`](https://www.npmjs.com/package/@prodsaas/taphtml) npm package.
 * **`landing`**: HTML and CSS landing page.
 
 ## Tech Stack
@@ -37,6 +38,12 @@ The project is structured as a monorepo containing the backend API, dashboard, b
 ### Widget
 * **Framework:** Preact
 * **Build Tool:** Vite
+* **Real-Time Client:** Socket.io-client
+
+### NPM Package
+* **Framework:** Preact
+* **Build Tool:** Vite
+* **Language:** TypeScript
 * **Real-Time Client:** Socket.io-client
 
 ## Features
@@ -86,6 +93,9 @@ Single Vite + Preact codebase for both Chrome and Firefox. Build command generat
 
 ### D) Embeddable Web Widget
 Embeddable script (~74 kB) built using Vite, Preact, and `socket.io-client` that operates in complete isolation from the website's background runtime scripts.
+
+### E) NPM Package
+Published on npm as [`@prodsaas/taphtml`](https://www.npmjs.com/package/@prodsaas/taphtml). You can install it directly in React or Next.js apps as a component, or load it through a script tag. Check [npmjs/README.md](npmjs/README.md) for installation and usage details.
 
 ## Local Development Setup
 
