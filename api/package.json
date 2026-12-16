@@ -4,7 +4,7 @@
   "main": "src/index.js",
   "scripts": {
     "start": "node src/index.js",
-    "dev": "nodemon src/index.js"
+    "dev": "node --watch src/index.js"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
@@ -20,8 +20,5 @@
     "redis": "^5.11.0",
     "socket.io": "^4.8.3",
     "web-push": "^3.6.7"
-  },
-  "devDependencies": {
-    "nodemon": "^3.1.14"
   }
 }
