@@ -15,6 +15,9 @@
     --github-icon: url("data:image/svg+xml,<svg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><path d='M12 2.247a10 10 0 0 0-3.162 19.487c.5.088.687-.212.687-.475 0-.237-.012-1.025-.012-1.862-2.513.462-3.163-.613-3.363-1.175a3.64 3.64 0 0 0-1.025-1.413c-.35-.187-.85-.65-.013-.662a2 2 0 0 1 1.538 1.025 2.137 2.137 0 0 0 2.912.825 2.1 2.1 0 0 1 .638-1.338c-2.225-.25-4.55-1.112-4.55-4.937a3.9 3.9 0 0 1 1.025-2.688 3.6 3.6 0 0 1 .1-2.65s.837-.262 2.75 1.025a9.43 9.43 0 0 1 5 0c1.912-1.3 2.75-1.025 2.75-1.025a3.6 3.6 0 0 1 .1 2.65 3.87 3.87 0 0 1 1.025 2.688c0 3.837-2.338 4.687-4.562 4.937a2.37 2.37 0 0 1 .674 1.85c0 1.338-.012 2.413-.012 2.75 0 .263.187.575.687.475A10.005 10.005 0 0 0 12 2.247'/></svg>");
     --chrome-icon: url("data:image/svg+xml,<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><circle cx='50' cy='50' fill='%23188fd1' r='20' /><path d='M8.5 26a48 48 0 0 1 83 0L62 29.5A24 24 0 0 0 26 50z' fill='%23ea3939' /><path d='M50 98A48 48 0 0 1 8.5 26L26 50a24 24 0 0 0 36 20.5z' fill='%234aae48' /><path d='M91.5 26A48 48 0 0 1 50 98l12-27.5a24 24 0 0 0 0-41z' fill='%23fed14b' /></svg>");
     --firefox-icon: url("data:image/svg+xml,<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><circle cx='50' cy='50' fill='%2380e' r='24' /><path d='M50 42c-14-7-11-8-16-11q-1.5-6 0-12-7.5 3-12 9c-1-4-1.4-7-1-12C8 24 2 38 2 50c0 31 26 49 48 49s48-16 48-49c0-5 0-9-3-16-9 21-23 40-45 40-8 0-23-4-23-25 7-2 16-3 23-7' fill='%23f73' /><path d='M50 42c-17 6-20-8-35 0 3 6 7 7 11 7 0 20 12 26 24 26 19 0 37-9 45-41-7-17-23-19-29-34-9 6-15 14-16 26 12 0 24 10 24 24 0 15-14 23-24 23-5 0-19-2-21-17 2-6 8-8 16-9 3-1 4-3 5-5' fill='%23fc3' /></svg>");
+    --npm-icon: url("data:image/svg+xml,<svg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><rect width='24' height='24' rx='4' fill='%23cb3837'/><path d='M4 4h16v16h-4V8h-4v12H4z' fill='%23fff'/></svg>");
+    --copy-icon: url("data:image/svg+xml,<svg viewBox='0 0 24 24' fill='none' stroke='%2340566d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' xmlns='http://www.w3.org/2000/svg'><rect x='9' y='9' width='13' height='13' rx='2'/><path d='M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1'/></svg>");
+    --check-icon: url("data:image/svg+xml,<svg viewBox='0 0 24 24' fill='none' stroke='%23166534' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' xmlns='http://www.w3.org/2000/svg'><polyline points='20 6 9 17 4 12'/></svg>");
     --slack-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' viewBox='0 0 512 512'><rect width='512' height='512' rx='15%' fill='%23fff'/><g fill='%23e01e5a'><path id='a' d='M149 305a39 39 0 0 1-78 0c0-22 17-39 39-39h39zm19 0a39 39 0 0 1 78 0v97a39 39 0 0 1-78 0z'/></g><use xlink:href='%23a' fill='%2336c5f0' transform='rotate(90 256 256)'/><use xlink:href='%23a' fill='%232eb67d' transform='rotate(180 256 256)'/><use xlink:href='%23a' fill='%23ecb22e' transform='rotate(270 256 256)'/></svg>");
     --discord-icon: url("data:image/svg+xml,<svg viewBox='0 0 100 100' xml:space='preserve' xmlns='http://www.w3.org/2000/svg'><g/><path d='M85.22 24.958c-11.459-8.575-22.438-8.334-22.438-8.334l-1.122 1.282c13.623 4.087 19.954 10.097 19.954 10.097-19.491-10.731-44.317-10.654-64.59 0 0 0 6.571-6.331 20.996-10.418l-.801-.962s-10.899-.24-22.438 8.334c0 0-11.54 20.755-11.54 46.319 0 0 6.732 11.54 24.442 12.101 0 0 2.965-3.526 5.369-6.571-10.177-3.045-14.024-9.376-14.024-9.376 6.394 4.001 12.859 6.505 20.916 8.094 13.108 2.698 29.413-.076 41.591-8.094 0 0-4.007 6.491-14.505 9.456a625 625 0 0 0 5.289 6.411c17.71-.561 24.441-12.101 24.441-12.02-.001-25.564-11.54-46.319-11.54-46.319M35.055 63.824c-4.488 0-8.174-3.927-8.174-8.815.328-11.707 16.102-11.671 16.348 0 0 4.888-3.607 8.815-8.174 8.815m29.249 0c-4.488 0-8.174-3.927-8.174-8.815.36-11.684 15.937-11.689 16.348 0 0 4.888-3.606 8.815-8.174 8.815' fill='%236665d2'/></svg>");
     --telegram-icon: url("data:image/svg+xml,<svg viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'><circle cx='16' cy='16' r='14' fill='url(%23a)'/><path d='M22.987 10.209c.124-.806-.642-1.441-1.358-1.127L7.365 15.345c-.514.225-.476 1.003.056 1.173l2.942.937c.562.179 1.17.086 1.66-.253l6.632-4.582c.2-.138.418.147.247.323l-4.774 4.922c-.463.477-.371 1.286.186 1.636l5.345 3.351c.6.376 1.37-.001 1.483-.726z' fill='%23fff'/><defs><linearGradient id='a' x1='16' y1='2' x2='16' y2='30'><stop stop-color='%2337bbfe'/><stop offset='1' stop-color='%23007dbb'/></linearGradient></defs></svg>");
@@ -314,24 +317,37 @@ header .github {
 }
 
 .editor-titlebar {
+    padding-left: 45px;
     height: 40px;
+    display: flex;
     background-color: #18191d;
     border-bottom: 1px solid #22242a;
 }
 
 .editor-tab {
-    margin-left: 45px;
     padding-inline: 16px;
-    width: fit-content;
     height: 100%;
     display: flex;
     align-items: center;
+    font-family: var(--inter-font);
     font-size: 14px;
     font-weight: 500;
+    color: #747985;
+    background-color: transparent;
+    border: 0;
+    border-top: 2px solid transparent;
+    border-right: 1px solid #22242a;
+    cursor: pointer;
+}
+
+.editor-tab:first-child {
+    border-left: 1px solid #22242a;
+}
+
+.editor-tab.active {
     color: #e3e4e8;
     background-color: #121316;
-    border-top: 2px solid var(--primary-color);
-    border-inline: 1px solid #22242a;
+    border-top-color: var(--primary-color);
 }
 
 .editor-layout {
@@ -352,6 +368,7 @@ header .github {
 }
 
 .editor-line span,
+.editor-code,
 .editor-code code {
     font-family: monospace;
     font-size: 14px;
@@ -391,6 +408,83 @@ header .github {
     text-decoration: underline;
 }
 
+.editor-code .comment {
+    color: #6a9955;
+}
+
+.npm {
+    margin-top: 50px;
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    border: 1px solid #dadce0;
+    border-radius: 30px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1), 0 4px 12px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.npm a {
+    padding: 10px 18px;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: background-color 0.15s ease-in-out;
+}
+
+.npm a::before {
+    content: "";
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    background: var(--npm-icon) no-repeat center / contain;
+}
+
+.npm a:hover,
+.npm button:hover {
+    background-color: #f3f4f6;
+}
+
+.npm .browser {
+    min-width: 0;
+    gap: 2px;
+}
+
+.npm code {
+    font-family: monospace;
+    font-size: 13px;
+    line-height: 1.2;
+    color: #29292f;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.npm button {
+    width: 44px;
+    align-self: stretch;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background-color: transparent;
+    border: 0;
+    border-left: 1px solid #e2e8f0;
+    cursor: pointer;
+    transition: background-color 0.15s ease-in-out;
+}
+
+.npm button::before {
+    content: "";
+    width: 16px;
+    height: 16px;
+    background: var(--copy-icon) no-repeat center / contain;
+}
+
+.npm button.copied::before {
+    background-image: var(--check-icon);
+}
+
 .steps {
     margin-top: 50px;
     width: 100%;
@@ -419,6 +513,12 @@ header .github {
     font-size: 14px;
     line-height: 1.5;
     color: #40566d;
+}
+
+.step code {
+    font-family: monospace;
+    font-size: 13px;
+    color: #29292f;
 }
 
 .info {
@@ -805,6 +905,11 @@ header .github {
     color: #40566d;
 }
 
+.trust-info a {
+    color: #29292f;
+    text-decoration: underline;
+}
+
 .trust-preview {
     padding: 20px;
     min-height: 200px;
@@ -1099,7 +1204,6 @@ footer {
     .footer-right {
         padding-right: 0;
     }
-
 
     .footer-bottom {
         padding-inline: 0;

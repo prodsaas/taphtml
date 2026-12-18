@@ -119,17 +119,19 @@
 
         <div class="install">
             <h2>Go live under <span>60 seconds</span></h2>
-            <h3>No complex steps or deep configuration. Just simple web standards.</h3>
+            <h3>Embed with a single script tag or install our npm package for React and Next.js.</h3>
             <div class="editor">
                 <div class="editor-titlebar">
-                    <div class="editor-tab">index.html</div>
+                    <button type="button" class="editor-tab active" onclick="switchTab(0)">index.html</button>
+                    <button type="button" class="editor-tab" onclick="switchTab(1)">App.jsx</button>
                 </div>
                 <div class="editor-layout">
                     <div class="editor-line">
                         <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span>
                     </div>
                     <pre class="editor-code"><code><span class="symbol-1">&lt;</span><span class="symbol-1">!</span><span class="color-1">DOCTYPE</span> <span class="color-2">html</span><span class="symbol-1">&gt;</span>
-<span class="symbol-1">&lt;</span><span class="color-1">html</span> <span class="color-2">lang</span><span class="symbol-2">=</span><span class="symbol-3"><span class="color-3">"en"</span></span><span class="symbol-1">&gt;</span><br />
+<span class="symbol-1">&lt;</span><span class="color-1">html</span> <span class="color-2">lang</span><span class="symbol-2">=</span><span class="symbol-3"><span class="color-3">"en"</span></span><span class="symbol-1">&gt;</span>
+
 <span class="symbol-1">&lt;</span><span class="color-1">head</span><span class="symbol-1">&gt;</span>
     <span class="symbol-1">&lt;</span><span class="color-1">script</span>
         <span class="color-2">async</span>
@@ -137,22 +139,50 @@
         <span class="color-2">src</span><span class="symbol-2">=</span><span class="symbol-3">"</span><span class="color-3 link">https://widget.taphtml.com</span><span class="symbol-3">"</span>
         <span class="color-2">data-id</span><span class="symbol-2">=</span><span class="symbol-3">"</span><span class="color-3">YOUR WIDGET ID</span><span class="symbol-3">"</span>
     <span class="symbol-1">&gt;</span><span class="symbol-1">&lt;/</span><span class="color-1">script</span><span class="symbol-1">&gt;</span>
-<span class="symbol-1">&lt;/</span><span class="color-1">head</span><span class="symbol-1">&gt;</span><br />
+<span class="symbol-1">&lt;/</span><span class="color-1">head</span><span class="symbol-1">&gt;</span>
+
 <span class="symbol-1">&lt;/</span><span class="color-1">html</span><span class="symbol-1">&gt;</span></code></pre>
+                    <pre class="editor-code" hidden><code><span class="comment">// npm i @prodsaas/taphtml</span>
+
+<span class="color-3">"use client"</span><span class="symbol-2">;</span> <span class="comment">// for Next.js</span>
+
+<span class="color-1">import</span> <span class="color-2">ChatWidget</span> <span class="color-1">from</span> <span class="color-3">"@prodsaas/taphtml"</span><span class="symbol-2">;</span>
+
+<span class="color-1">export default function</span> <span class="color-2">App</span><span class="symbol-2">() {</span>
+    <span class="color-1">return</span> <span class="symbol-2">(</span>
+        <span class="symbol-1">&lt;</span><span class="color-1">ChatWidget</span> <span class="color-2">widgetID</span><span class="symbol-2">=</span><span class="color-3">"YOUR WIDGET ID"</span> <span class="symbol-1">/&gt;</span>
+    <span class="symbol-2">);</span>
+<span class="symbol-2">}</span></code></pre>
                 </div>
+                <script>
+                    function switchTab(i) {
+                        document.querySelectorAll('.editor-tab').forEach((t, idx) => t.classList.toggle('active', idx === i));
+                        document.querySelectorAll('.editor-code').forEach((c, idx) => c.hidden = idx !== i);
+                    }
+                </script>
+            </div>
+            <div class="npm">
+                <a href="https://www.npmjs.com/package/@prodsaas/taphtml" target="_blank" rel="noopener noreferrer">
+                    <div class="browser">
+                        <span>Available on npm</span>
+                        <code>npm i @prodsaas/taphtml</code>
+                    </div>
+                </a>
+                <button type="button" aria-label="Copy npm command" title="Copy command"
+                    onclick="navigator.clipboard?.writeText('npm i @prodsaas/taphtml');this.classList.add('copied');clearTimeout(this._t);this._t=setTimeout(()=>this.classList.remove('copied'),1500)"></button>
             </div>
             <div class="steps">
                 <div class="step">
                     <h4>1. Create Account</h4>
-                    <p>Sign up securely on our dashboard via Google, Email & Password or Passkeys.</p>
+                    <p>Sign up securely on our dashboard via Google, Email & Password, or Passkeys.</p>
                 </div>
                 <div class="step">
-                    <h4>2. Copy Script</h4>
-                    <p>Grab your unique installation script tag pre-configured with your widget ID.</p>
+                    <h4>2. Get Your Widget ID</h4>
+                    <p>Copy your widget ID or script tag from the Installation page in your dashboard.</p>
                 </div>
                 <div class="step">
-                    <h4>3. Paste & Launch</h4>
-                    <p>Drop the script code inside the head or body of your HTML file. That's it!</p>
+                    <h4>3. Embed & Launch</h4>
+                    <p>Paste the script in your HTML, or install <code>@prodsaas/taphtml</code> in React or Next.js.</p>
                 </div>
             </div>
         </div>
@@ -419,8 +449,10 @@
                     <div class="trust-info">
                         <h4>MIT License & GitHub</h4>
                         <p>
-                            Our complete code repository is entirely public. You can easily self-host entire application
-                            on your own local infrastructure.
+                            Our complete code repository is public on GitHub and published on
+                            <a href="https://www.npmjs.com/package/@prodsaas/taphtml" target="_blank"
+                                rel="noopener noreferrer">npm</a>. You can easily self-host the entire application on
+                            your own local infrastructure.
                         </p>
                     </div>
                     <div class="trust-preview license">
@@ -482,11 +514,12 @@
             <div class="footer-right">
                 <div class="footer-links">
                     <h3>LINKS</h3>
-                    <a href="https://dashboard.taphtml.com">Dashboard</a>
                     <a href="https://chromewebstore.google.com/detail/igaicifkgdcchcdopefiebgdmkehbfbe">Chrome
                         Extension</a>
                     <a href="https://addons.mozilla.org/en-US/firefox/addon/taphtml/">Firefox Extension</a>
                     <a href="https://github.com/prodsaas/taphtml">GitHub Repository</a>
+                    <a href="https://www.npmjs.com/package/@prodsaas/taphtml" target="_blank"
+                        rel="noopener noreferrer">npm Package</a>
                 </div>
                 <div class="footer-links">
                     <h3>COMPLIANCE</h3>
